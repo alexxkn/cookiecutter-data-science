@@ -1,0 +1,10 @@
+services:
+  ml-service:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: alexxkn/credit-card-default-api:v1
+    container_name: credit-card-default-api
+    ports:
+      - "5000:5000"
+    restart: unless-stopped
